@@ -1,0 +1,4 @@
+google-cloud-pubsub>=2.18
+streamlit>=1.30
+pandas>=2.0
+pycryptodome>=3.19

@@ -1,0 +1,26 @@
+# --- Secrets / credentials (NE JAMAIS COMMITER) ---
+cle.json
+*.key
+*.pem
+keys/
+service_account*.json
+*credentials*.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# --- Données générées à l'exécution ---
+blockchain.json
+
+# --- Éditeurs / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*~
