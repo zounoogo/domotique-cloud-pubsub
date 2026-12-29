@@ -2,7 +2,7 @@
 
 Projet du module Protocole IoT (INPT, S2-P2).
 
-Simulation d'un système domotique qui génère des donnees de capteurs (température,
+Simulation d'un système domotique qui génère des données de capteurs (température,
 humidité), les publie sur Google Cloud Pub/Sub, les consomme côté abonné et les
 affiche dans un dashboard Streamlit. Un module complémentaire simule la
 sécurisation des données par signature RSA et un journal de type « blockchain » JSON.
